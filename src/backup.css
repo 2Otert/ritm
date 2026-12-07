@@ -1,0 +1,8 @@
+.backup-preview {margin:16px 0; padding:16px; border:1px solid #444649; border-radius:16px; background:#212325}
+.backup-panel .backup-preview h3 {margin-top:0}
+.backup-filename {overflow-wrap:anywhere; color:#b8b8ba}
+.backup-preview dl {display:grid; grid-template-columns:minmax(0,1fr) auto; gap:8px; font-size:14px}
+.backup-preview dd {margin:0; color:#ffb38f; text-align:right; font-variant-numeric:tabular-nums}
+.backup-panel [role=alert] {margin:12px 0; color:#ffab95}
+.backup-panel [role=status] {margin:12px 0}
+.backup-panel .import:focus-within {outline:2px solid #ff854b; outline-offset:3px}

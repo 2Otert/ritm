@@ -1,0 +1,29 @@
+.workout>h1{margin:20px 0}
+.workout h2{font-size:21px}
+.workout .spread{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.workout .start-card,.workout .program,.workout .rest{border:1px solid #343638;background:#1e2022;border-radius:20px;padding:16px;margin:12px 0 16px}
+.workout .start-card{border-top:3px solid #ff854b}
+.workout .program h3{margin:6px 0 12px}
+.workout .start-card button,.workout .program .primary{margin-top:12px}
+.workout .start-card button{width:100%}
+.workout .program .primary{margin:0;flex:1}
+.workout .workout-title{align-items:flex-start}
+.workout .workout-title button{font-size:13px}
+.workout .rest{position:sticky;top:0;z-index:1;box-shadow:0 6px 14px #0004}
+.workout .rest b{display:block;font-size:30px;font-variant-numeric:tabular-nums}
+.workout .rest button{font-size:13px;padding:8px}
+.workout .set-row{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr)) 40px 30px;gap:6px;align-items:end;margin:10px 0}
+.workout .set-row label{font-size:12px;color:#c3c4c6;min-width:0}
+.workout .set-row input,.workout .set-row select{padding:7px;min-height:44px;margin-top:4px;font-size:16px}
+.workout .set-row select{font-size:12px;padding:4px}
+.workout .set-row button{padding:0}
+.workout .set-row.done button[aria-pressed=true]{color:#1a1b1b;background:#ff854b}
+.workout .previous,.workout .total{color:#c3c4c6;margin:12px 0}
+.workout .pick{width:100%;margin:12px 0;text-align:left;justify-content:space-between}
+.workout .pick span{color:inherit}
+.workout .pick b{color:#ff854b;flex-shrink:0}
+.workout .program-items{margin:14px 0}
+.workout .program-items>div{margin:8px 0}
+.workout dialog form button{white-space:normal}
+.workout button:disabled{opacity:.55}
+@media(max-width:360px){.workout .set-row{grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr)) 34px 26px;gap:4px}.workout .program,.workout .rest{padding:12px}}

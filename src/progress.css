@@ -1,0 +1,21 @@
+.progress .progress-field {display:block; font-size:14px; color:#c3c4c6; margin-bottom:12px}
+.progress .progress-field select {margin-top:5px}
+.progress .chart-panel .chips {margin:12px 0}
+.progress .chart-value b {font-size:30px; color:#ff854b}
+.progress .chart {width:100%; height:172px; display:block}
+.progress .chart-dates,.progress .chart-value span {font-size:13px; color:#c3c4c6}
+.progress .chart-range {display:block; margin-top:10px; font-size:13px; color:#c3c4c6}
+.progress .chart-range input {padding:0; accent-color:#ff854b; margin:0; background:none}
+.progress .record-grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:8px}
+.progress .record-grid .program {margin-bottom:0}
+.progress .record-grid b {display:block; margin:10px 0}
+.progress .calendar-title h2 {margin:auto; font-size:18px; text-align:center}
+.progress .calendar-grid {display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:4px; text-align:center; margin:12px 0}
+.progress .calendar-grid button {padding:0; width:100%; font-size:13px; border-radius:9px}
+.progress .calendar-grid .logged {color:#ffd1ba; background:#563322}
+.progress .calendar-grid [aria-current=date] {outline:1px solid #ff854b; outline-offset:-1px}
+.progress .calendar-grid [aria-pressed=true] {color:#191715; background:#ff854b}
+.progress .calendar-empty {margin-top:12px}
+.progress .week-plan {padding:0; list-style:none; margin:10px 0}
+.progress .week-plan li {padding:8px 0; border-top:1px solid #373839; margin:0}
+.progress .week-plan small {flex-shrink:0}

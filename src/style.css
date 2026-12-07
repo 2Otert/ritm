@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;background:#151617;color:#faf8f4;font:16px -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+main{margin:auto;max-width:480px;min-height:100svh;padding:calc(16px + env(safe-area-inset-top)) 24px calc(12px + env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+header,nav,.actions{display:flex;align-items:center}
+header{font-size:22px;font-weight:600;gap:4px;margin-left:-6px}
+small,.date,span,p{color:#b8b8b7}
+small{margin-left:auto;font-size:13px;font-weight:400}
+.date:first-letter{text-transform:uppercase}
+h1{font-size:clamp(32px,9vw,40px);letter-spacing:-1px;margin:8px 0 0}
+.dial{position:relative;width:min(100%,38svh,348px);aspect-ratio:1;margin:auto;display:grid;place-content:center;text-align:center;gap:8px;container-type:inline-size}
+.dial svg{position:absolute;inset:0;width:100%}
+strong{font-size:clamp(30px,18cqw,64px);font-variant-numeric:tabular-nums;letter-spacing:-.04em;font-weight:500}
+.actions{gap:12px}
+button{background:#303133;color:inherit;border:0;border-radius:16px;font:600 17px inherit;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer;min-height:56px;flex:1}
+.actions button:first-child{background:#ff793e;color:#191715;flex:1.45}
+button:disabled{color:#aaa;cursor:default}
+button:active{opacity:.8}
+nav{border-top:1px solid #38393a;padding-top:12px;margin:0 -8px}
+nav button{background:none;color:#afafae;font-size:12px;font-weight:500;display:grid;justify-items:center;align-content:center;gap:8px}
+[aria-current]{color:#ff793e}
+article{margin:auto 0}
+article button{padding:0 20px}
+p{line-height:1.5}
